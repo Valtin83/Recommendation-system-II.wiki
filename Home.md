@@ -1,5 +1,5 @@
 
-**`Сервис рекомендации банковских продуктов.`**
+**`Сервис рекомендации банковских продуктов`**
 
 Стек технологий: Java 17, Spring Boot, Spring Data JPA, Java Telegram Bot Api, PostgreSQL, Swagger
 
